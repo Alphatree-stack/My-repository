@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Genres of Music</title>
+<style>
+body{background:black;color:white;text-align:center;font-family:Arial;padding:20px;}
+h1{color:yellow;}
+button{background:green;color:white;padding:12px 18px;margin:6px;border:none;border-radius:8px;font-size:16px;}
+#info{background:#222;padding:20px;margin-top:20px;border-radius:10px;min-height:120px;}
+h2{color:yellow;}
+</style>
+</head>
+<body>
+
+<h1>Genres of Music</h1>
+<p>Tap a genre to learn about it</p>
+
+<button onclick="show('afrobeats')">Afrobeats</button>
+<button onclick="show('hiphop')">Hip Hop</button>
+<button onclick="show('amapiano')">Amapiano</button>
+<button onclick="show('gospel')">Gospel</button>
+<button onclick="show('rnb')">R&B</button>
+<button onclick="show('reggae')">Reggae</button>
+
+<div id="info">
+<h2>Welcome</h2>
+<p>Choose a genre above.</p>
+</div>
+
+<script>
+function show(genre){
+  let title = "";
+  let text = "";
+
+  if(genre=="afrobeats"){
+    title="Afrobeats";
+    text="From Nigeria and Ghana. Danceable beats and catchy melodies.<br><br>Artists: Burna Boy, Wizkid, Davido, Ayra Starr";
+  }
+  if(genre=="hiphop"){
+    title="Hip Hop";
+    text="Built on rapping, DJing, breakdancing and graffiti. Started in New York in the 1970s.<br><br>Artists: Kendrick Lamar, Drake, Nicki Minaj";
+  }
+  if(genre=="amapiano"){
+    title="Amapiano";
+    text="From South Africa. Deep house with piano melodies and log drum bass.<br><br>Artists: Kabza De Small, DJ Maphorisa, Uncle Waffles";
+  }
+  if(genre=="gospel"){
+    title="Gospel";
+    text="Christian music about faith, hope and praise. Powerful singing and choirs.<br><br>Artists: Mercy Chinwo, Sinach, Kirk Franklin";
+  }
+  if(genre=="rnb"){
+    title="R&B";
+    text="Rhythm and Blues. Smooth singing about love and feelings.<br><br>Artists: Beyonce, Usher, Tems, SZA";
+  }
+  if(genre=="reggae"){
+    title="Reggae";
+    text="From Jamaica. Relaxed rhythm, messages of peace and freedom.<br><br>Artists: Bob Marley, Damian Marley, Chronixx";
+  }
+
+  document.getElementById("info").innerHTML = "<h2>"+title+"</h2><p>"+text+"</p>";
+}
+</script>
+
+</body>
+</html>
